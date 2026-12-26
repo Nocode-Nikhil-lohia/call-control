@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: call-control
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm --prefix client install --include=dev && CI=false npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: VAPI_API_KEY
+        sync: false
+      - key: VAPI_PHONE_NUMBER_ID
+        sync: false
+      - key: VAPI_ASSISTANT_ID
+        sync: false
+      - key: VAPI_ASSISTANT_NAME
+        value: Angelina
+      - key: TRANSFER_NUMBER
+        sync: false

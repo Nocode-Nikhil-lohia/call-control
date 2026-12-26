@@ -1,0 +1,39 @@
+{
+  "name": "call-control",
+  "version": "1.0.0",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "nodemon src/server.js",
+    "client": "cd client && npm start",
+    "build": "cd client && npm run build",
+    "start": "node src/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "check": "node --check src/server.js && node --check src/config.js && node --check src/providerStore.js && node --check src/crmStore.js && node --check src/hubspot.js"
+  },
+  "keywords": [
+    "vapi",
+    "voice-ai",
+    "call-center",
+    "react",
+    "express",
+    "hubspot",
+    "crm"
+  ],
+  "author": "Nikhil Lohia",
+  "license": "MIT",
+  "type": "commonjs",
+  "description": "An open-source AI call center: outbound voice calls with Vapi, live listening, real-time call steering, and a CRM feedback loop with HubSpot.",
+  "dependencies": {
+    "axios": "^1.7.9",
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=20.12"
+  }
+}
