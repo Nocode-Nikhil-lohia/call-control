@@ -7,6 +7,10 @@
 
 Built by [Nikhil Lohia](https://www.linkedin.com/in/nikhil-lohia/). The full case study is inside the app under **About**.
 
+[![Watch the Call Control launch film](docs/assets/launch-film-poster.jpg)](docs/assets/Call-Control-Launch-Film.mp4)
+
+▶ **[Watch the launch film (0:54, with sound)](docs/assets/Call-Control-Launch-Film.mp4)**
+
 ![Call Control landing page](docs/screenshots/landing.png)
 
 ## What it does
