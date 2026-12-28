@@ -336,12 +336,12 @@
 <span class="tok-dim"># place an outbound call</span>
 <span class="tok-cmd">curl</span> -X POST http://localhost:8080/initiate-call \
   -H <span class="tok-str">"Content-Type: application/json"</span> \
-  -d <span class="tok-str">'{"phoneNumber":"+919876543210","name":"Aarav Mehta"}'</span>
+  -d <span class="tok-str">'{"phoneNumber":"+919876543210","customerName":"Aarav Mehta"}'</span>
 
 <span class="tok-dim"># steer the live call: say a line as the assistant</span>
 <span class="tok-cmd">curl</span> -X POST http://localhost:8080/control-call \
   -H <span class="tok-str">"Content-Type: application/json"</span> \
-  -d <span class="tok-str">'{"callId":"&lt;call-id&gt;","action":"say","message":"Offer a 4 pm slot."}'</span></pre>
+  -d <span class="tok-str">'{"callId":"&lt;call-id&gt;","type":"say","content":"Offer a 4 pm slot."}'</span></pre>
           </div>
         </div>
       </div>

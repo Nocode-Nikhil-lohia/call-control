@@ -37,7 +37,7 @@ function App() {
   const finalCallIdRef = useRef(null);
 
   const assistantName = providerState?.assistantName || 'Angelina';
-  const transferNumber = providerState?.transferNumber || '+919289671390';
+  const transferNumber = providerState?.transferNumber || '';
   const presetContact = contacts.find((contact) => contact.id === presetContactId) || null;
 
   // ---------- provider state ----------

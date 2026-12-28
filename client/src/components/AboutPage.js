@@ -47,7 +47,7 @@ const FEATURES = [
   {
     icon: Handshake,
     title: 'Transfer & takeover',
-    body: 'One click hands the caller to a human operator on +91 9289671390. Angelina can also trigger the transfer herself when someone asks for a person.'
+    body: 'One click hands the caller to the human operator number you configure. Angelina can also trigger the transfer herself when someone asks for a person.'
   },
   {
     icon: ReceiptText,

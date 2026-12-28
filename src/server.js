@@ -41,7 +41,11 @@ function providerErrorMessage(error) {
   const data = error.response?.data;
   if (typeof data === "string" && data.trim()) return data.trim();
   if (data && typeof data === "object") {
-    return data.message || data.error || data.errorMessage || error.message;
+    const message = data.message ?? data.error ?? data.errorMessage;
+    if (Array.isArray(message)) return message.map(String).join(" ");
+    if (message && typeof message === "object") return message.message || JSON.stringify(message);
+    if (typeof message === "string" && message.trim()) return message;
+    if (typeof data.error === "string" && data.error.trim()) return data.error.trim();
   }
   return error.message || "Provider request failed.";
 }

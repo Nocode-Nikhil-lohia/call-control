@@ -82,6 +82,9 @@ Open `http://localhost:8080`. Use `npm run dev` for React hot reload on `http://
 | Method | Route | Purpose |
 | --- | --- | --- |
 | GET | `/api/health` | Liveness check |
+| GET | `/api/providers` | List providers and active state (masked) |
+| PUT | `/api/providers/active` | Switch active provider |
+| PUT | `/api/providers/:id` | Save provider credentials |
 | POST | `/initiate-call` | Start an outbound call |
 | GET | `/api/calls/:callId` | Poll call status and artifacts |
 | GET | `/api/calls/:callId/recording?type=mono\|stereo` | Stream/download recording via proxy |
@@ -91,4 +94,5 @@ Open `http://localhost:8080`. Use `npm run dev` for React hot reload on `http://
 | POST | `/api/crm/contacts/:id/log-call` | Attach call outcome to a contact |
 | GET | `/api/crm/hubspot` | Connection status (masked) |
 | POST | `/api/crm/hubspot/connect` | Save and verify HubSpot token |
+| POST | `/api/crm/hubspot/disconnect` | Remove stored HubSpot token |
 | POST | `/api/crm/hubspot/sync` | Sync contacts both ways |

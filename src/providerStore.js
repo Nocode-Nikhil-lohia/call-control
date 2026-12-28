@@ -11,17 +11,13 @@ const ALLOWED_FIELDS = {
   custom: ['name', 'apiKey', 'apiBaseUrl', 'phoneNumberId', 'assistantId']
 };
 
-function hasUsableConfigKey() {
-  return Boolean(baseConfig.apiKey && baseConfig.apiKey !== 'your-vapi-api-key');
-}
-
 function defaultState() {
   return {
     active: 'vapi',
     providers: {
       vapi: {
         name: 'Vapi',
-        apiKey: hasUsableConfigKey() ? baseConfig.apiKey : '',
+        apiKey: baseConfig.apiKey || '',
         phoneNumberId: baseConfig.phoneNumberId || '',
         assistantId: baseConfig.assistantId || '',
         apiBaseUrl: baseConfig.apiBaseUrl || 'https://api.vapi.ai'
